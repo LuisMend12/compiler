@@ -15,7 +15,7 @@ Stack familiarity: C++ Advanced (self-reported)
 
 ## Goals
 Primary: Understand the project end to end as it is built (default for a beginner on a new project; learner can change it)
-Capability goal: Not specified
+Capability goal: Learn compilers well enough by building one from scratch, then move on to ML compilers
 
 ## Preferences
 Checkpoint frequency: Frequent
